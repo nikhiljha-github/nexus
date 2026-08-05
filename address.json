@@ -1,0 +1,59 @@
+[
+    {
+      "id": "prop-001",
+      "address": "456 Meadowlark Dr",
+      "city": "San Ramon",
+      "state": "CA",
+      "zipCode": "94583",
+      "distanceMiles": 0.4,
+      "salePrice": 1420000,
+      "saleDate": "2026-05-18",
+      "propertyDetails": {
+        "bedrooms": 4,
+        "bathrooms": 3.0,
+        "squareFeet": 2350,
+        "lotSizeSqFt": 6100,
+        "yearBuilt": 1998,
+        "propertyType": "Single Family"
+      },
+      "pricePerSqFt": 604.26
+    },
+    {
+      "id": "prop-002",
+      "address": "789 Canyon Ridge Rd",
+      "city": "San Ramon",
+      "state": "CA",
+      "zipCode": "94583",
+      "distanceMiles": 0.9,
+      "salePrice": 1495000,
+      "saleDate": "2026-06-02",
+      "propertyDetails": {
+        "bedrooms": 5,
+        "bathrooms": 3.5,
+        "squareFeet": 2720,
+        "lotSizeSqFt": 7500,
+        "yearBuilt": 2003,
+        "propertyType": "Single Family"
+      },
+      "pricePerSqFt": 549.63
+    },
+    {
+      "id": "prop-003",
+      "address": "321 Windermere Ct",
+      "city": "San Ramon",
+      "state": "CA",
+      "zipCode": "94583",
+      "distanceMiles": 1.2,
+      "salePrice": 1380000,
+      "saleDate": "2026-04-29",
+      "propertyDetails": {
+        "bedrooms": 3,
+        "bathrooms": 2.5,
+        "squareFeet": 2100,
+        "lotSizeSqFt": 5400,
+        "yearBuilt": 1995,
+        "propertyType": "Single Family"
+      },
+      "pricePerSqFt": 657.14
+    }
+]
